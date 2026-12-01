@@ -1,0 +1,24 @@
+<template>
+   <lightning-card title="Student Management Dashboard">
+       <div class="slds-p-around_medium">
+
+        
+           <lightning-button
+               label="Refresh Student Detail"
+               onclick={handleRefresh}>
+           </lightning-button>
+
+           <c-student-list
+               onstudentselect={handleStudentSelect}>
+           </c-student-list>
+
+           <c-student-detail
+               student={selectedStudent}>
+           </c-student-detail>
+
+
+       </div>
+                  <c-student-notification></c-student-notification>
+
+   </lightning-card>
+</template>

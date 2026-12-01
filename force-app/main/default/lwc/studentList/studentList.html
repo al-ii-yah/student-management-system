@@ -1,0 +1,12 @@
+<template>
+    <lightning-card title="Student List">
+       <template for:each={students} for:item="student">
+           <c-student-card
+               key={student.id}
+               student={student}
+               onselectstudent={handleSelectStudent}>
+           </c-student-card>
+       </template>
+   </lightning-card>
+
+</template>

@@ -1,0 +1,20 @@
+<template>
+   <lightning-card title="Student Detail">
+       <template if:true={student}>
+           <div class="slds-p-around_medium">
+               <p><b>Name:</b> {student.name}</p>
+               <p><b>Course:</b> {student.course}</p>
+               <p><b>City:</b> {student.city}</p>
+
+               <lightning-button
+                   label="Open Account List"
+                   onclick={navigateToAccountList}>
+               </lightning-button>
+           </div>
+       </template>
+
+       <template if:false={student}>
+           <p class="slds-p-around_medium">Please select a student.</p>
+       </template>
+   </lightning-card>
+</template>
